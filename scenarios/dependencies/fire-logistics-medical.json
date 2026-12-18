@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "dependency-fire-logistics-medical",
+  "seed": 703,
+  "difficulty": "easy",
+  "max_ticks": 35,
+  "city": {
+    "nodes": ["A", "B", "C", "D"],
+    "roads": [
+      {"source": "A", "target": "B", "travel_time": 1, "status": "OPEN"},
+      {"source": "B", "target": "C", "travel_time": 1, "status": "OPEN"},
+      {"source": "C", "target": "D", "travel_time": 1, "status": "OPEN"}
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I-fire",
+      "location": "B",
+      "type": "FIRE",
+      "severity": 5,
+      "trapped_people": 2,
+      "injured_people": 1,
+      "required_resources": {"FIRE_TRUCK": 1},
+      "deadline": 28,
+      "work_remaining": 2
+    }
+  ],
+  "resources": [
+    {"id": "fire-0", "type": "FIRE_TRUCK", "location": "A", "capacity": 1},
+    {"id": "ambulance-0", "type": "AMBULANCE", "location": "C", "capacity": 3}
+  ],
+  "hospitals": [
+    {"id": "H0", "location": "D", "capacity": 3}
+  ],
+  "shelters": [],
+  "events": []
+}

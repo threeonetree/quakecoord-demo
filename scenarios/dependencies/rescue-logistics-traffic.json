@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "dependency-rescue-logistics-traffic",
+  "seed": 702,
+  "difficulty": "easy",
+  "max_ticks": 30,
+  "city": {
+    "nodes": ["A", "B", "C"],
+    "roads": [
+      {"source": "A", "target": "B", "travel_time": 1, "status": "OPEN"},
+      {"source": "C", "target": "B", "travel_time": 1, "status": "OPEN"}
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I-collapse",
+      "location": "B",
+      "type": "COLLAPSE",
+      "severity": 5,
+      "trapped_people": 2,
+      "injured_people": 0,
+      "required_resources": {"RESCUE_TEAM": 1, "EXCAVATOR": 1},
+      "deadline": 24,
+      "work_remaining": 2
+    }
+  ],
+  "resources": [
+    {"id": "rescue-0", "type": "RESCUE_TEAM", "location": "A", "capacity": 1},
+    {"id": "excavator-0", "type": "EXCAVATOR", "location": "C", "capacity": 1},
+    {"id": "ambulance-0", "type": "AMBULANCE", "location": "A", "capacity": 2}
+  ],
+  "hospitals": [
+    {"id": "H0", "location": "C", "capacity": 2}
+  ],
+  "shelters": [],
+  "events": []
+}

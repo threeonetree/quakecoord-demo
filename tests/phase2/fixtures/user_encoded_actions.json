@@ -1,0 +1,50 @@
+[
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"kind\\\": \\\"rescue\\\", \\\"incident_id\\\": \\\"I00\\\", \\\"resource_ids\\\": [\\\"excavator-0\\\", \\\"rescue_team-0\\\"]}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  },
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"kind\\\": \\\"rescue\\\", \\\"incident_id\\\": \\\"I01\\\", \\\"resource_ids\\\": [\\\"fire_truck-0\\\"]}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  },
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"kind\\\": \\\"transport\\\", \\\"incident_id\\\": \\\"I02\\\", \\\"resource_id\\\": \\\"ambulance-0\\\", \\\"hospital_id\\\": \\\"H0\\\", \\\"patients\\\": 2}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  },
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"kind\\\": \\\"rescue\\\", \\\"incident_id\\\": \\\"I00\\\", \\\"resource_ids\\\": [\\\"excavator-0\\\", \\\"rescue_team-0\\\"]}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  },
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"incident_id\\\": \\\"I00\\\", \\\"kind\\\": \\\"rescue\\\", \\\"resource_ids\\\": [\\\"excavator-0\\\", \\\"rescue_team-0\\\"]}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  },
+  {
+    "scenario_id": "easy-42",
+    "arguments": "{\"action\": \"{\\\"incident_id\\\": \\\"I00\\\", \\\"kind\\\": \\\"rescue\\\", \\\"resource_ids\\\": [\\\"excavator-0\\\"]}\"}",
+    "original_result": {
+      "code": "invalid_tool_arguments",
+      "ok": false
+    }
+  }
+]

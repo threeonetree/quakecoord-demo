@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "id": "dependency-medical-traffic",
+  "seed": 701,
+  "difficulty": "easy",
+  "max_ticks": 25,
+  "city": {
+    "nodes": ["A", "B", "C"],
+    "roads": [
+      {"source": "A", "target": "B", "travel_time": 1, "status": "OPEN"},
+      {"source": "B", "target": "C", "travel_time": 1, "status": "OPEN"}
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I-medical",
+      "location": "B",
+      "type": "MEDICAL",
+      "severity": 4,
+      "trapped_people": 0,
+      "injured_people": 3,
+      "required_resources": {},
+      "deadline": 18,
+      "work_remaining": 0
+    }
+  ],
+  "resources": [
+    {"id": "ambulance-0", "type": "AMBULANCE", "location": "A", "capacity": 3}
+  ],
+  "hospitals": [
+    {"id": "H0", "location": "C", "capacity": 3}
+  ],
+  "shelters": [],
+  "events": []
+}

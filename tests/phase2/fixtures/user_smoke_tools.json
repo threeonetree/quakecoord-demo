@@ -1,0 +1,672 @@
+[
+  {
+    "arguments": "{}",
+    "name": "get_incidents",
+    "result": {
+      "data": [
+        {
+          "created_at": 0,
+          "deadline": 30,
+          "fatalities": 0,
+          "first_response_at": null,
+          "id": "I",
+          "in_transit": 0,
+          "initial_people": 3,
+          "initial_trapped": 2,
+          "injured_people": 1,
+          "location": "B",
+          "required_resources": {
+            "EXCAVATOR": 1,
+            "RESCUE_TEAM": 1
+          },
+          "rescued_people": 0,
+          "reserved_patients": 0,
+          "severity": 3,
+          "status": "ACTIVE",
+          "trapped_people": 2,
+          "treated_people": 0,
+          "type": "COLLAPSE",
+          "work_remaining": 2
+        }
+      ],
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{}",
+    "name": "get_resources",
+    "result": {
+      "data": [
+        {
+          "available_ticks": 0,
+          "busy_ticks": 0,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "E",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "EXCAVATOR"
+        },
+        {
+          "available_ticks": 0,
+          "busy_ticks": 0,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "F",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "FIRE_TRUCK"
+        },
+        {
+          "available_ticks": 0,
+          "busy_ticks": 0,
+          "capacity": 3,
+          "edge_remaining": 0,
+          "id": "M",
+          "location": "B",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 0,
+          "busy_ticks": 0,
+          "capacity": 2,
+          "edge_remaining": 0,
+          "id": "M2",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 0,
+          "busy_ticks": 0,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "R",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "RESCUE_TEAM"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{}",
+    "name": "get_hospitals",
+    "result": {
+      "data": [
+        {
+          "beds": 0,
+          "capacity": 4,
+          "id": "H",
+          "location": "C",
+          "reserved_beds": 0,
+          "status": "OPEN"
+        },
+        {
+          "beds": 0,
+          "capacity": 4,
+          "id": "H2",
+          "location": "D",
+          "reserved_beds": 0,
+          "status": "OPEN"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"source\": \"A\", \"target\": \"B\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "A",
+          "B"
+        ],
+        "travel_time": 1
+      },
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"source\": \"B\", \"target\": \"C\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "B",
+          "C"
+        ],
+        "travel_time": 2
+      },
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"source\": \"B\", \"target\": \"D\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "B",
+          "D"
+        ],
+        "travel_time": 1
+      },
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"action\": {\"incident_id\": \"I\", \"kind\": \"rescue\", \"resource_ids\": [\"R\", \"E\"]}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A0-1",
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"action\": {\"hospital_id\": \"H2\", \"incident_id\": \"I\", \"kind\": \"transport\", \"patients\": 1, \"resource_id\": \"M\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A0-2",
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A0-1\"}",
+    "name": "dispatch",
+    "result": {
+      "allocation_id": "A0-1",
+      "ok": true,
+      "scheduled": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A0-2\"}",
+    "name": "dispatch",
+    "result": {
+      "allocation_id": "A0-2",
+      "ok": true,
+      "scheduled": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"action\": {\"destination\": \"B\", \"kind\": \"move\", \"resource_id\": \"M2\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A0-3",
+      "ok": true
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A0-2\"}",
+    "name": "dispatch",
+    "result": {
+      "code": "already_dispatched",
+      "ok": false
+    },
+    "tick": 0
+  },
+  {
+    "arguments": "{}",
+    "name": "get_incidents",
+    "result": {
+      "data": [
+        {
+          "created_at": 0,
+          "deadline": 30,
+          "fatalities": 0,
+          "first_response_at": 1,
+          "id": "I",
+          "in_transit": 1,
+          "initial_people": 3,
+          "initial_trapped": 2,
+          "injured_people": 0,
+          "location": "B",
+          "required_resources": {
+            "EXCAVATOR": 1,
+            "RESCUE_TEAM": 1
+          },
+          "rescued_people": 0,
+          "reserved_patients": 0,
+          "severity": 3,
+          "status": "ACTIVE",
+          "trapped_people": 2,
+          "treated_people": 0,
+          "type": "COLLAPSE",
+          "work_remaining": 2
+        }
+      ],
+      "ok": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{}",
+    "name": "get_resources",
+    "result": {
+      "data": [
+        {
+          "available_ticks": 1,
+          "busy_ticks": 1,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "E",
+          "location": "B",
+          "route": [],
+          "status": "WORKING",
+          "task_id": "T00001",
+          "type": "EXCAVATOR"
+        },
+        {
+          "available_ticks": 1,
+          "busy_ticks": 0,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "F",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "FIRE_TRUCK"
+        },
+        {
+          "available_ticks": 1,
+          "busy_ticks": 1,
+          "capacity": 3,
+          "edge_remaining": 0,
+          "id": "M",
+          "location": "D",
+          "route": [],
+          "status": "WORKING",
+          "task_id": "T00002",
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 1,
+          "busy_ticks": 0,
+          "capacity": 2,
+          "edge_remaining": 0,
+          "id": "M2",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 1,
+          "busy_ticks": 1,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "R",
+          "location": "B",
+          "route": [],
+          "status": "WORKING",
+          "task_id": "T00001",
+          "type": "RESCUE_TEAM"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{}",
+    "name": "get_hospitals",
+    "result": {
+      "data": [
+        {
+          "beds": 0,
+          "capacity": 4,
+          "id": "H",
+          "location": "C",
+          "reserved_beds": 0,
+          "status": "OPEN"
+        },
+        {
+          "beds": 0,
+          "capacity": 4,
+          "id": "H2",
+          "location": "D",
+          "reserved_beds": 1,
+          "status": "OPEN"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"source\": \"A\", \"target\": \"B\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "A",
+          "B"
+        ],
+        "travel_time": 1
+      },
+      "ok": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"action\": {\"kind\": \"move\", \"resource_id\": \"M2\", \"destination\": \"B\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A1-1",
+      "ok": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"allocation_id\": \"ALLOC-1\"}",
+    "name": "dispatch",
+    "result": {
+      "code": "unknown_allocation",
+      "ok": false
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A00001\"}",
+    "name": "dispatch",
+    "result": {
+      "code": "unknown_allocation",
+      "ok": false
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A1-1\"}",
+    "name": "dispatch",
+    "result": {
+      "allocation_id": "A1-1",
+      "ok": true,
+      "scheduled": true
+    },
+    "tick": 1
+  },
+  {
+    "arguments": "{\"source\": \"B\", \"target\": \"C\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "B",
+          "C"
+        ],
+        "travel_time": 2
+      },
+      "ok": true
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"source\": \"B\", \"target\": \"D\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "B",
+          "D"
+        ],
+        "travel_time": 1
+      },
+      "ok": true
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"action\": {\"incident_id\": \"I\", \"kind\": \"transport\", \"resource_id\": \"M2\", \"hospital_id\": \"H\", \"patients\": 2}}",
+    "name": "allocate_resource",
+    "result": {
+      "code": "insufficient_patients",
+      "ok": false
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"action\": {\"hospital_id\": \"H\", \"incident_id\": \"I\", \"kind\": \"transport\", \"patients\": 1, \"resource_id\": \"M2\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "code": "insufficient_patients",
+      "ok": false
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"action\": {\"hospital_id\": \"H2\", \"incident_id\": \"I\", \"kind\": \"transport\", \"patients\": 1, \"resource_id\": \"M2\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "code": "insufficient_patients",
+      "ok": false
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"action\": {\"destination\": \"C\", \"kind\": \"move\", \"resource_id\": \"M2\"}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A2-1",
+      "ok": true
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{\"allocation_id\": \"a0e2d3f1\"}",
+    "name": "dispatch",
+    "result": {
+      "code": "unknown_allocation",
+      "ok": false
+    },
+    "tick": 2
+  },
+  {
+    "arguments": "{}",
+    "name": "get_incidents",
+    "result": {
+      "data": [
+        {
+          "created_at": 0,
+          "deadline": 30,
+          "fatalities": 0,
+          "first_response_at": 1,
+          "id": "I",
+          "in_transit": 0,
+          "initial_people": 3,
+          "initial_trapped": 2,
+          "injured_people": 2,
+          "location": "B",
+          "required_resources": {
+            "EXCAVATOR": 1,
+            "RESCUE_TEAM": 1
+          },
+          "rescued_people": 2,
+          "reserved_patients": 0,
+          "severity": 3,
+          "status": "ACTIVE",
+          "trapped_people": 0,
+          "treated_people": 1,
+          "type": "COLLAPSE",
+          "work_remaining": 0
+        }
+      ],
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{}",
+    "name": "get_resources",
+    "result": {
+      "data": [
+        {
+          "available_ticks": 3,
+          "busy_ticks": 3,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "E",
+          "location": "B",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "EXCAVATOR"
+        },
+        {
+          "available_ticks": 3,
+          "busy_ticks": 0,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "F",
+          "location": "A",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "FIRE_TRUCK"
+        },
+        {
+          "available_ticks": 3,
+          "busy_ticks": 2,
+          "capacity": 3,
+          "edge_remaining": 0,
+          "id": "M",
+          "location": "D",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 3,
+          "busy_ticks": 1,
+          "capacity": 2,
+          "edge_remaining": 0,
+          "id": "M2",
+          "location": "B",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "AMBULANCE"
+        },
+        {
+          "available_ticks": 3,
+          "busy_ticks": 3,
+          "capacity": 1,
+          "edge_remaining": 0,
+          "id": "R",
+          "location": "B",
+          "route": [],
+          "status": "AVAILABLE",
+          "task_id": null,
+          "type": "RESCUE_TEAM"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{}",
+    "name": "get_hospitals",
+    "result": {
+      "data": [
+        {
+          "beds": 0,
+          "capacity": 4,
+          "id": "H",
+          "location": "C",
+          "reserved_beds": 0,
+          "status": "OPEN"
+        },
+        {
+          "beds": 1,
+          "capacity": 4,
+          "id": "H2",
+          "location": "D",
+          "reserved_beds": 0,
+          "status": "OPEN"
+        }
+      ],
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{\"source\": \"B\", \"target\": \"C\"}",
+    "name": "find_route",
+    "result": {
+      "data": {
+        "nodes": [
+          "B",
+          "C"
+        ],
+        "travel_time": 2
+      },
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{\"action\": {\"kind\": \"transport\", \"incident_id\": \"I\", \"resource_id\": \"M2\", \"hospital_id\": \"H\", \"patients\": 1}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A3-1",
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A3-1\"}",
+    "name": "dispatch",
+    "result": {
+      "allocation_id": "A3-1",
+      "ok": true,
+      "scheduled": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{\"action\": {\"kind\": \"transport\", \"incident_id\": \"I\", \"resource_id\": \"M\", \"hospital_id\": \"H2\", \"patients\": 1}}",
+    "name": "allocate_resource",
+    "result": {
+      "allocation_id": "A3-2",
+      "ok": true
+    },
+    "tick": 3
+  },
+  {
+    "arguments": "{\"allocation_id\": \"A3-1\"}",
+    "name": "dispatch",
+    "result": {
+      "code": "already_dispatched",
+      "ok": false
+    },
+    "tick": 3
+  }
+]

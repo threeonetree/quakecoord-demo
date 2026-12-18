@@ -1,0 +1,109 @@
+{
+  "version": "phase8-v1",
+  "scope": "hard",
+  "generator": "quakecoord.simulator.scenario.generate_scenario",
+  "base_seed": 8042,
+  "per_difficulty": 25,
+  "cases": [
+    {
+      "path": "../scenarios/phase8/hard/hard-8242.json",
+      "sha256": "3cdba62f2c8e905515411fcf2c129b6ea3b6bf1cb578e9a88218d8d7a2492a24"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8243.json",
+      "sha256": "4a32236036bd03166507afc9fa9cc51ff2494140a8854b5e0024a6332f71c517"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8244.json",
+      "sha256": "c745e41188cf0790ed130e4dc039eec54791dd561feb7e9ae3910b0a1a5a3f0a"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8245.json",
+      "sha256": "7bc9bacb5c19b8fde681d6fc67ec68749e4d09896653cbc4ed25b238ce4d750b"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8246.json",
+      "sha256": "f91ac67ef17130c14a7e8ec52e658882c58212dfce60f93f8df80899afc27b7c"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8247.json",
+      "sha256": "03d609960c3720e9c3445d7d569044985c8023310df4737440bb89b71601837d"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8248.json",
+      "sha256": "52097b4cfd9b57b75f303592aa318d247fd4d438a491e4322534dd56e5ee4823"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8249.json",
+      "sha256": "a3084019b5be976d3495dd27fdfc674da89b7bed0a8db20eda179e7bbab13e0b"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8250.json",
+      "sha256": "66b8cf0bdd60f4969014f79d5a400d3e8456e9d485d68a51744ef84119e7be5a"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8251.json",
+      "sha256": "64e3b9975ab7f00740b81df4208d9c3714824e80fc782bbdefb574b336b045c2"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8252.json",
+      "sha256": "d29063942f4e93c8cece5d4a2aacab98160a2d5dd31093d87d66283b257b95bd"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8253.json",
+      "sha256": "3398d8b8fb3b30a9135b67f1a137c20a0315a3fa2a5c9c1874f0fbe2b313b6b0"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8254.json",
+      "sha256": "1b64387df6edcffe0ab378094d241741502e0712775196f46a35617bd8bc7fff"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8255.json",
+      "sha256": "b910388222c8b817d57594cdca678fd8a90717d0b6f470c4a8cd8b3d7145c8a6"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8256.json",
+      "sha256": "fe46af8f81abb55d710f2a8409cb3bd150584156a7a6d9ef14f7065ec343e049"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8257.json",
+      "sha256": "4ab59b33e20e10828ff6d446928b66505a18b6cc6d2f73e3409434eeb95a1b11"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8258.json",
+      "sha256": "153899c5027219df82ca1e23ba4aa285b38de050bd7468102606ddc8ba2917aa"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8259.json",
+      "sha256": "f80109e2e54d589537ded3b1bac8a60c92af69cd1b1ef222b006ba0ec4621cf0"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8260.json",
+      "sha256": "683694751689e7db6496fe16fa874426339cfd87ddcb0711af4687daa45b3af8"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8261.json",
+      "sha256": "b424fdcb9888083759fae96ecc380fe7b8ed3aa504ce885bc48111dd20312d8d"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8262.json",
+      "sha256": "c8164a98048956444e95436703c67678fb3739d9e5a52cdeaa83fe205132c6c9"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8263.json",
+      "sha256": "778e4e061be997f1da4e1a94e5ac98424519772efc04c1373ba959ddb72b0d88"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8264.json",
+      "sha256": "dcc5211e5972b3d1938742d60ce4b0879450102d5353e5fafeb04511e72105ed"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8265.json",
+      "sha256": "73f0a96530e6cf9e34b550c30193c1634a33dfd357ec10bc1e7aa59b71b696ef"
+    },
+    {
+      "path": "../scenarios/phase8/hard/hard-8266.json",
+      "sha256": "b23e2123ac5c135114e5631806376a07920d9da14d9df8935c88fb579dd0acd1"
+    }
+  ]
+}

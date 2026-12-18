@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "id": "hard-8253",
+  "seed": 8253,
+  "difficulty": "hard",
+  "max_ticks": 120,
+  "city": {
+    "nodes": [
+      "N00",
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13",
+      "N14",
+      "N15"
+    ],
+    "roads": [
+      {
+        "source": "N00",
+        "target": "N01",
+        "travel_time": 1,
+        "status": "BLOCKED"
+      },
+      {
+        "source": "N00",
+        "target": "N04",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N01",
+        "target": "N02",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N01",
+        "target": "N05",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "N02",
+        "target": "N03",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N02",
+        "target": "N06",
+        "travel_time": 2,
+        "status": "CONGESTED"
+      },
+      {
+        "source": "N03",
+        "target": "N07",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "N04",
+        "target": "N05",
+        "travel_time": 3,
+        "status": "BLOCKED"
+      },
+      {
+        "source": "N04",
+        "target": "N08",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N05",
+        "target": "N06",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N05",
+        "target": "N09",
+        "travel_time": 2,
+        "status": "CONGESTED"
+      },
+      {
+        "source": "N06",
+        "target": "N07",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N06",
+        "target": "N10",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N07",
+        "target": "N11",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "N08",
+        "target": "N09",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N08",
+        "target": "N12",
+        "travel_time": 3,
+        "status": "OPEN"
+      },
+      {
+        "source": "N09",
+        "target": "N10",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N09",
+        "target": "N13",
+        "travel_time": 1,
+        "status": "BLOCKED"
+      },
+      {
+        "source": "N10",
+        "target": "N11",
+        "travel_time": 2,
+        "status": "BLOCKED"
+      },
+      {
+        "source": "N10",
+        "target": "N14",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N11",
+        "target": "N15",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "N12",
+        "target": "N13",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "N13",
+        "target": "N14",
+        "travel_time": 1,
+        "status": "CONGESTED"
+      },
+      {
+        "source": "N14",
+        "target": "N15",
+        "travel_time": 1,
+        "status": "OPEN"
+      }
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I00",
+      "location": "N12",
+      "type": "COLLAPSE",
+      "severity": 5,
+      "trapped_people": 1,
+      "injured_people": 1,
+      "required_resources": {
+        "RESCUE_TEAM": 1,
+        "EXCAVATOR": 2
+      },
+      "deadline": 50,
+      "work_remaining": 3,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I01",
+      "location": "N03",
+      "type": "FIRE",
+      "severity": 5,
+      "trapped_people": 8,
+      "injured_people": 4,
+      "required_resources": {
+        "FIRE_TRUCK": 1
+      },
+      "deadline": 39,
+      "work_remaining": 5,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I02",
+      "location": "N03",
+      "type": "MEDICAL",
+      "severity": 4,
+      "trapped_people": 0,
+      "injured_people": 1,
+      "required_resources": {},
+      "deadline": 69,
+      "work_remaining": 0,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I03",
+      "location": "N06",
+      "type": "COLLAPSE",
+      "severity": 2,
+      "trapped_people": 8,
+      "injured_people": 2,
+      "required_resources": {
+        "RESCUE_TEAM": 1,
+        "EXCAVATOR": 1
+      },
+      "deadline": 68,
+      "work_remaining": 3,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I04",
+      "location": "N12",
+      "type": "FIRE",
+      "severity": 1,
+      "trapped_people": 2,
+      "injured_people": 3,
+      "required_resources": {
+        "FIRE_TRUCK": 1
+      },
+      "deadline": 48,
+      "work_remaining": 2,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I05",
+      "location": "N01",
+      "type": "MEDICAL",
+      "severity": 3,
+      "trapped_people": 0,
+      "injured_people": 2,
+      "required_resources": {},
+      "deadline": 34,
+      "work_remaining": 0,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I06",
+      "location": "N04",
+      "type": "COLLAPSE",
+      "severity": 1,
+      "trapped_people": 8,
+      "injured_people": 1,
+      "required_resources": {
+        "RESCUE_TEAM": 1,
+        "EXCAVATOR": 2
+      },
+      "deadline": 71,
+      "work_remaining": 4,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I07",
+      "location": "N08",
+      "type": "FIRE",
+      "severity": 2,
+      "trapped_people": 1,
+      "injured_people": 1,
+      "required_resources": {
+        "FIRE_TRUCK": 1
+      },
+      "deadline": 50,
+      "work_remaining": 6,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I08",
+      "location": "N03",
+      "type": "MEDICAL",
+      "severity": 5,
+      "trapped_people": 0,
+      "injured_people": 2,
+      "required_resources": {},
+      "deadline": 43,
+      "work_remaining": 0,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "I09",
+      "location": "N08",
+      "type": "COLLAPSE",
+      "severity": 2,
+      "trapped_people": 6,
+      "injured_people": 2,
+      "required_resources": {
+        "RESCUE_TEAM": 1,
+        "EXCAVATOR": 1
+      },
+      "deadline": 37,
+      "work_remaining": 5,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    }
+  ],
+  "resources": [
+    {
+      "id": "rescue_team-0",
+      "type": "RESCUE_TEAM",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "rescue_team-1",
+      "type": "RESCUE_TEAM",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-0",
+      "type": "AMBULANCE",
+      "location": "N00",
+      "capacity": 4,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-1",
+      "type": "AMBULANCE",
+      "location": "N00",
+      "capacity": 4,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "fire_truck-0",
+      "type": "FIRE_TRUCK",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "fire_truck-1",
+      "type": "FIRE_TRUCK",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "excavator-0",
+      "type": "EXCAVATOR",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "excavator-1",
+      "type": "EXCAVATOR",
+      "location": "N00",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "H0",
+      "location": "N00",
+      "beds": 0,
+      "capacity": 15,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    },
+    {
+      "id": "H1",
+      "location": "N15",
+      "beds": 0,
+      "capacity": 12,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "S0",
+      "location": "N03",
+      "capacity": 100,
+      "occupants": 0,
+      "status": "OPEN"
+    }
+  ],
+  "events": [
+    {
+      "id": "E-new",
+      "tick": 12,
+      "kind": "new_incident",
+      "incident": {
+        "id": "I-new",
+        "location": "N06",
+        "type": "MEDICAL",
+        "severity": 3,
+        "trapped_people": 0,
+        "injured_people": 2,
+        "required_resources": {},
+        "deadline": 70,
+        "work_remaining": 0,
+        "status": "ACTIVE",
+        "created_at": 0,
+        "first_response_at": null,
+        "reserved_patients": 0,
+        "in_transit": 0,
+        "rescued_people": 0,
+        "treated_people": 0,
+        "fatalities": 0,
+        "initial_people": 0,
+        "initial_trapped": 0
+      }
+    },
+    {
+      "id": "E-road",
+      "tick": 14,
+      "kind": "road",
+      "source": "N05",
+      "target": "N06",
+      "status": "BLOCKED"
+    }
+  ]
+}

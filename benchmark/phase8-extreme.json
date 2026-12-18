@@ -1,0 +1,109 @@
+{
+  "version": "phase8-v1",
+  "scope": "extreme",
+  "generator": "quakecoord.simulator.scenario.generate_scenario",
+  "base_seed": 8042,
+  "per_difficulty": 25,
+  "cases": [
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8342.json",
+      "sha256": "fac5d208cd94b24ead301b690649d2e31cc79348abbfcf440dcb8f597f1918dd"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8343.json",
+      "sha256": "d50c8a35ee9a3e8d84898aa3f14cc75ccb471fe2a244ce532ae550016d1a7b99"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8344.json",
+      "sha256": "ef810612170bc0834123a813916b6bd318b43e6871983d6d15471fb0d07bdb1c"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8345.json",
+      "sha256": "03eb0bb9a98a8b4ea4eb04d9d2c936e092215b8c7da0a257ba53d0d220a31f39"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8346.json",
+      "sha256": "f0c4d3255a7ca08d9a23f0e8ee72f2abd1c06cbfbef17e677887b9046eab30a1"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8347.json",
+      "sha256": "e25891176188b03246cd0082e785779b5505fb59d12ebc0b035abcd18632d81f"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8348.json",
+      "sha256": "c0dd4cc3c8da5a163256658dcda3d2bcef34b9b121d1a903fa43591c98c95e4c"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8349.json",
+      "sha256": "d1dcf3c071b63d1649232895b97801838963388a64748b957c6ccbabf074568c"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8350.json",
+      "sha256": "76b68c80dc1e7a955aee7b47d515a53af0f9f9d51c65d39703cf9fb96ffeec8b"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8351.json",
+      "sha256": "615ccb6a267f0d6eac1ef1e5056119cbb64d3c404e82d331fc96c946aecf99e6"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8352.json",
+      "sha256": "789cbf8094220dce73fd61a812da586f0e5cebc035785c3ec2868f02629b674e"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8353.json",
+      "sha256": "7758487758efccdbfa71c7516f019966b0673ede44ece4bf9178d4f3c866f8ed"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8354.json",
+      "sha256": "792e49b8dc9f4fbbdaee4bd13633925fb31990ca0acfefcdce767532e33d2791"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8355.json",
+      "sha256": "2cf55006cdac0c2ecb1873daa21e6682f72b79d5b5d3d783c4c20e2d85054d60"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8356.json",
+      "sha256": "e396e1f94215cf882a45737cc96bcbb88bf15e0ba32133537fabd0119312db2f"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8357.json",
+      "sha256": "6786669bd801dae0665b1d688fd30aca4d869c21d6edd5e4ded7f7a48ef06942"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8358.json",
+      "sha256": "99fa08b68792a6e0cb55cd4bb2062f0009c60308cb5c1a49ef4f66223d54e78a"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8359.json",
+      "sha256": "b00e6dad3ad4ec9c6d5939aaef9b10301a0721e89c38fd3f3240dbfa8816e554"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8360.json",
+      "sha256": "c5a4c30ecc194a57e597cbb9042ae080b59e33a759cd64bdf66d5585726f6118"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8361.json",
+      "sha256": "5f544159aff7d5878a168325fd9e2e0d45c9a0e05d31c3b6c95012eb5db8941b"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8362.json",
+      "sha256": "9b5eb7bbd859042855f2e16e8ffd91c10ce92a21b564972902dce8c85fed2de2"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8363.json",
+      "sha256": "0a86545fb4679c88ff4a9d25c3dd985d013d770fa336887292dc42e6a6d6f40b"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8364.json",
+      "sha256": "1aba6965e071eaafe83aab891082cba5b671ab6715fa95f9d9882230d49cb83e"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8365.json",
+      "sha256": "8f245a5f7b1005b87589d1b8534d6811ae389b6706f9ceeb7ff5eac904dc5108"
+    },
+    {
+      "path": "../scenarios/phase8/extreme/extreme-8366.json",
+      "sha256": "7f6679cefeb6343b72b355a3cd5b7449112e395b2d690f5e12197fff9a30a2f5"
+    }
+  ]
+}

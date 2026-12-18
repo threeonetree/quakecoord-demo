@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "id": "tiny",
+  "seed": 42,
+  "difficulty": "easy",
+  "max_ticks": 40,
+  "city": {
+    "nodes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "roads": [
+      {
+        "source": "A",
+        "target": "B",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "B",
+        "target": "C",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "B",
+        "target": "D",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "D",
+        "target": "C",
+        "travel_time": 3,
+        "status": "OPEN"
+      }
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I",
+      "location": "B",
+      "type": "COLLAPSE",
+      "severity": 3,
+      "trapped_people": 2,
+      "injured_people": 1,
+      "required_resources": {
+        "RESCUE_TEAM": 1,
+        "EXCAVATOR": 1
+      },
+      "deadline": 30,
+      "work_remaining": 2,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    }
+  ],
+  "resources": [
+    {
+      "id": "R",
+      "type": "RESCUE_TEAM",
+      "location": "A",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "E",
+      "type": "EXCAVATOR",
+      "location": "A",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "F",
+      "type": "FIRE_TRUCK",
+      "location": "A",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "M",
+      "type": "AMBULANCE",
+      "location": "B",
+      "capacity": 3,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "M2",
+      "type": "AMBULANCE",
+      "location": "A",
+      "capacity": 2,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "H",
+      "location": "C",
+      "beds": 0,
+      "capacity": 4,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    },
+    {
+      "id": "H2",
+      "location": "D",
+      "beds": 0,
+      "capacity": 4,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "S",
+      "location": "D",
+      "capacity": 10,
+      "occupants": 0,
+      "status": "OPEN"
+    }
+  ],
+  "events": []
+}

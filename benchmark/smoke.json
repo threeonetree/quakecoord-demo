@@ -1,0 +1,9 @@
+{
+  "version": "phase2-v1",
+  "cases": [
+    {
+      "path": "../examples/rescue_transport.json",
+      "sha256": "6a1062d0f04e711a08013f995a15563f3656b0be69a640d453bcc243ac940b60"
+    }
+  ]
+}

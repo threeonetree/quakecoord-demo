@@ -1,0 +1,21 @@
+{
+  "0": [
+    {
+      "kind": "rescue",
+      "incident_id": "I",
+      "resource_ids": [
+        "R",
+        "E"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "kind": "transport",
+      "incident_id": "I",
+      "resource_id": "M",
+      "hospital_id": "H",
+      "patients": 3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "1.0",
+  "scenarios": [
+    "easy/easy-42.json",
+    "easy/easy-43.json",
+    "easy/easy-44.json",
+    "easy/easy-45.json",
+    "easy/easy-46.json",
+    "medium/medium-142.json",
+    "medium/medium-143.json",
+    "medium/medium-144.json",
+    "medium/medium-145.json",
+    "medium/medium-146.json",
+    "hard/hard-242.json",
+    "hard/hard-243.json",
+    "hard/hard-244.json",
+    "hard/hard-245.json",
+    "hard/hard-246.json",
+    "extreme/extreme-342.json",
+    "extreme/extreme-343.json",
+    "extreme/extreme-344.json",
+    "extreme/extreme-345.json",
+    "extreme/extreme-346.json"
+  ]
+}

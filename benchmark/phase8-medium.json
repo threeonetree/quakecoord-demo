@@ -1,0 +1,109 @@
+{
+  "version": "phase8-v1",
+  "scope": "medium",
+  "generator": "quakecoord.simulator.scenario.generate_scenario",
+  "base_seed": 8042,
+  "per_difficulty": 25,
+  "cases": [
+    {
+      "path": "../scenarios/phase8/medium/medium-8142.json",
+      "sha256": "282b2af7a99201faee7b7c5d9038968b8a6c1d450d86b3bfec53d37b6a59e4c4"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8143.json",
+      "sha256": "98eb9969686c8a1f043ebf40e67f3b6361bb97e8a0e0ea3edf583194db30d110"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8144.json",
+      "sha256": "324ae2c6bb40ad17a1c7cc20989ab57d0af19b07ec4df03c7383bf2989ea69b8"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8145.json",
+      "sha256": "21cf891da0a9b2e458c68beadfc04dc4606c01b4342ecff13be3e91fb04248b0"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8146.json",
+      "sha256": "2fd4faaf020d9a13bdd7f979a5bf71203ce83f14bce1e4705802145673b96e05"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8147.json",
+      "sha256": "4003e2f2d6e3bb5b9794474741ddb1b0c341edfc25f689957dd0f346aa15f3fd"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8148.json",
+      "sha256": "669d36a66beb14417276e9284e76665ed9c18371d1afbfd0760108d15436f842"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8149.json",
+      "sha256": "c392b533570cee2085210a238f9d9042f03861a0cad0b7928455824d5dbf9621"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8150.json",
+      "sha256": "aa9ad98aa853e60d21fc9774de11ec85c30f411ad3fa89ec4a6f15290b33e4e4"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8151.json",
+      "sha256": "e4da910bf6977f5f1498362d11e81c83705a274aac0147ec4f69237898b18120"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8152.json",
+      "sha256": "548427a7da2fe03c103f3435fbacc8329b3a0e7b647a0b8dd99ed55cfa8f362e"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8153.json",
+      "sha256": "4cc848bafddd89b7ca0279863dee17ba226a95f521380574838358b15b0dde77"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8154.json",
+      "sha256": "68e5566355cfe5df4b7264d4cbe6943f0ad7c24131951af9183a54db5caba9d3"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8155.json",
+      "sha256": "b6259ff6e13b3101152c469d4bfc1b42da340fa3c5efe230920cad0755c74a97"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8156.json",
+      "sha256": "fe7904b0b9f0b732c8dd40e90249aefb5579eb1c4128e8a9241cee199fcb1f6e"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8157.json",
+      "sha256": "ecefb3e7cfe52bb31ec42dc07a4357b59a0eddf1edf6e6da81a58946d2643d4c"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8158.json",
+      "sha256": "a95365082f5cdad0ef397db9d95fef78e9f0996d52139aa239cbde266281b870"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8159.json",
+      "sha256": "9b340a0934f3fdb34d2ee653eb9c560ef44d6b6a8f2058a4208c7180acf49e10"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8160.json",
+      "sha256": "51f64401f477286d3ba4fc495b1216e0c159523091e4302373093c71ac009a3d"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8161.json",
+      "sha256": "c3614178c536323637d8f2448f34a0abdfdb63b263712ea391657515d8d53084"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8162.json",
+      "sha256": "b13fb96b6d30fba118f7831cfaa2135999fff4f4b4271e5ae8af26f8a9b9de39"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8163.json",
+      "sha256": "75d50788ec5bef73ebfb0c0bc9562a001f0b242a30db5fceb3c152c9199aaa12"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8164.json",
+      "sha256": "d07c104fcae54a432af454c62c78ca5978b33ffb1d84d368ea72bdefc1d7a9c6"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8165.json",
+      "sha256": "cb4714f4670d16ec6fa5b1544899a61316781c05b19355ee44b786c34dbdf1b7"
+    },
+    {
+      "path": "../scenarios/phase8/medium/medium-8166.json",
+      "sha256": "9f7955a1eed930b6f6b6c011d929bed07bd2f8b0745b208f0ecbafeff4fcec2b"
+    }
+  ]
+}

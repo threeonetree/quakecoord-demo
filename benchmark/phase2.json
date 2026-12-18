@@ -1,0 +1,85 @@
+{
+  "version": "phase2-v1",
+  "cases": [
+    {
+      "path": "../scenarios/easy/easy-42.json",
+      "sha256": "d6ccc7d7b7e6fb650272159a82c33fa5d10784a87ebc7b2f706732d9f8ad7c0a"
+    },
+    {
+      "path": "../scenarios/easy/easy-43.json",
+      "sha256": "681a2e8cf1f6497c101f46b531b58a222e6717dc96b296d207a6e6e896c59f81"
+    },
+    {
+      "path": "../scenarios/easy/easy-44.json",
+      "sha256": "defe6995f79d08e950f120f5994ecdbfcb7a12dc1e442ba47bfc8a265a8875fc"
+    },
+    {
+      "path": "../scenarios/easy/easy-45.json",
+      "sha256": "f10ed0aabc6f5a232b9838c5ed37dfb67fa755aef01c57bb088981500cc29788"
+    },
+    {
+      "path": "../scenarios/easy/easy-46.json",
+      "sha256": "8b53a035675ef85c5d4c654acd08408133da4e7cdcedddf29f5505ade3d6385b"
+    },
+    {
+      "path": "../scenarios/extreme/extreme-342.json",
+      "sha256": "4d75eead3aa4105d287dc474a48f12fe384d82ca67425de620ad54da9453db34"
+    },
+    {
+      "path": "../scenarios/extreme/extreme-343.json",
+      "sha256": "56318943a226de6c618700e4e9e68833378d3b66a1c15bdcad1037b278af7d9f"
+    },
+    {
+      "path": "../scenarios/extreme/extreme-344.json",
+      "sha256": "4e0f5393e19c5b65ddfcb7ec7fc0f02f0a058dc77ed0ef0493c05a0f11d72a65"
+    },
+    {
+      "path": "../scenarios/extreme/extreme-345.json",
+      "sha256": "19894ffa42c9bb10c872300eca61f2cb363426460d92ab3993f69e37c0d771f5"
+    },
+    {
+      "path": "../scenarios/extreme/extreme-346.json",
+      "sha256": "95fb02acdaf746917b3546256ba5f65e3425d1b4cf49ccff16d6ed868a54c457"
+    },
+    {
+      "path": "../scenarios/hard/hard-242.json",
+      "sha256": "6391811fecef7109c4f72da1be1e8a2341da8ef6fa6266fb99a9caca7a5698ef"
+    },
+    {
+      "path": "../scenarios/hard/hard-243.json",
+      "sha256": "d31bbeb9d36e4d11c7f6bf4b0d1fda694cd869a5419891d40dfb96b12b821b85"
+    },
+    {
+      "path": "../scenarios/hard/hard-244.json",
+      "sha256": "850ef1c51b0163932bb364f5aad892672294a6b575336b037b64fdf3b22c9c95"
+    },
+    {
+      "path": "../scenarios/hard/hard-245.json",
+      "sha256": "609216f6ea416f5ab05de9936d076a8c3aa24e48bd7f5e1d851c34f26aebd47b"
+    },
+    {
+      "path": "../scenarios/hard/hard-246.json",
+      "sha256": "f4ccc8b2858a3162847382aaf5a29f90c607c8073c5d058491cdf7605f9d7519"
+    },
+    {
+      "path": "../scenarios/medium/medium-142.json",
+      "sha256": "6acf336cb86966b47d198876b9f230a3f05b11bd0c63f965d773bdc06abb4a61"
+    },
+    {
+      "path": "../scenarios/medium/medium-143.json",
+      "sha256": "f0726a50393a8187f5f2e85050f403b4529024e4ac7da082a065f34e73bc95e7"
+    },
+    {
+      "path": "../scenarios/medium/medium-144.json",
+      "sha256": "dcc7f541b7e55f01b27b81b405dd84e29ed62eebc6ecc3ec943661169dfd357e"
+    },
+    {
+      "path": "../scenarios/medium/medium-145.json",
+      "sha256": "74feba52bed56f941766a2de9f3eea74fd6b1d2792d173b84289428618bd70c0"
+    },
+    {
+      "path": "../scenarios/medium/medium-146.json",
+      "sha256": "d056917dd061fc9ed35c1b497e9144af9eaa121f06beec4c05c99b3eeefbf9ea"
+    }
+  ]
+}

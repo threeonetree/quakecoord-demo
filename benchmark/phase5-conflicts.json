@@ -1,0 +1,85 @@
+{
+  "version": "phase5-v1",
+  "cases": [
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-01.json",
+      "sha256": "672fc05a400044f9b620d93377e5fe6ba34e0000a08d8d09f67e6616cc072e87"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-02.json",
+      "sha256": "94fad9e9dff93852c922bb705212860a4512a660379660a43c8ef3fca01b7bc5"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-03.json",
+      "sha256": "23e50e70de160dc013779d0a4dfe1deebddc2ab311a8bfa1c76e29f84d41d612"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-04.json",
+      "sha256": "b510cbad8b02c905952d98c2ed829170aea9fb144916dac48cec312958aeba9e"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-05.json",
+      "sha256": "049134b276b01c5f8d0d621d09da7fd3acb087115151bfd23859ecd2f4e8f39d"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-06.json",
+      "sha256": "d7445645b3314519975c692498349da998a2f82b3940e8bf1dfd702d9ea02310"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-07.json",
+      "sha256": "88c5024621df106b1af7c60972c813799c7c740b6f94676ae622b80473f47947"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-08.json",
+      "sha256": "9860d282310927b5b27ce746d8014cb838f1be8702dc1d9831d6417e7bd1cb6c"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-09.json",
+      "sha256": "aceb1205190da07d8a726fa1f5afdae494ef95682dae5627ed224ac7dad3d090"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-excavator-10.json",
+      "sha256": "0cbea85b6c3d56fa6e103c712ac9f9a4b39358f35fecbd275cdc28c46b52fc25"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-11.json",
+      "sha256": "f8db156f745deb2b1c123c828902cc6980d456f83bb48f1ca0a63b68d9f36f0d"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-12.json",
+      "sha256": "85caee4038526a4cc59fd74607670715a6caacac3bacda0b93365b4d6a9aabe8"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-13.json",
+      "sha256": "ceb5e154276b80dd9d715076a694f8296ccba7bac1368da8f47807c0814d1499"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-14.json",
+      "sha256": "fe40f1339b14a5a064263c7adde12101b12b54e8bfe1f37dc97cef8252773b11"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-15.json",
+      "sha256": "ebc6f8642754d3df2a35d7ef1a2ff1596ae8ec82dd191284a3a79c8f43883f8d"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-16.json",
+      "sha256": "3703d8e2d318296d3e7b33eddf4962f9456d54ecda4e4a54756016dea1672f81"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-17.json",
+      "sha256": "6d3fa34640f77c508e021b8fbcd39477d4b98bffe0d718e316daa0b630fd19d6"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-18.json",
+      "sha256": "a7567873fa829d6a3ca98f3d5435af8faa5789bc127be2f983b615cdf61b11f9"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-19.json",
+      "sha256": "ead4cde8c68dfd8c8671d5e4fefae63e80d33715ad47381c0525dfd8c9203783"
+    },
+    {
+      "path": "../scenarios/conflicts/conflict-fire-truck-20.json",
+      "sha256": "60bd6ef4b987ef7cf74de2b98001b1327f15c29254abe734a7a6f8e0864b86f7"
+    }
+  ]
+}

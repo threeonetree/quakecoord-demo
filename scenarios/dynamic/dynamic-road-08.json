@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "id": "dynamic-road-08",
+  "seed": 6007,
+  "difficulty": "hard",
+  "max_ticks": 55,
+  "city": {
+    "nodes": [
+      "BASE",
+      "A",
+      "B",
+      "C",
+      "D",
+      "H0N",
+      "H1N"
+    ],
+    "roads": [
+      {
+        "source": "BASE",
+        "target": "A",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "A",
+        "target": "B",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "B",
+        "target": "C",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "A",
+        "target": "D",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "D",
+        "target": "C",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "C",
+        "target": "H0N",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "C",
+        "target": "H1N",
+        "travel_time": 2,
+        "status": "OPEN"
+      },
+      {
+        "source": "H0N",
+        "target": "H1N",
+        "travel_time": 1,
+        "status": "OPEN"
+      }
+    ]
+  },
+  "incidents": [
+    {
+      "id": "I-main",
+      "location": "C",
+      "type": "COLLAPSE",
+      "severity": 5,
+      "trapped_people": 3,
+      "injured_people": 3,
+      "required_resources": {
+        "RESCUE_TEAM": 1
+      },
+      "deadline": 45,
+      "work_remaining": 5,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    }
+  ],
+  "resources": [
+    {
+      "id": "rescue-team-0",
+      "type": "RESCUE_TEAM",
+      "location": "BASE",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "rescue-team-1",
+      "type": "RESCUE_TEAM",
+      "location": "BASE",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-0",
+      "type": "AMBULANCE",
+      "location": "BASE",
+      "capacity": 4,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-1",
+      "type": "AMBULANCE",
+      "location": "BASE",
+      "capacity": 4,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "H0",
+      "location": "H0N",
+      "beds": 0,
+      "capacity": 20,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    },
+    {
+      "id": "H1",
+      "location": "H1N",
+      "beds": 0,
+      "capacity": 20,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    }
+  ],
+  "shelters": [],
+  "events": [
+    {
+      "id": "E-road",
+      "tick": 1,
+      "kind": "road",
+      "source": "A",
+      "target": "B",
+      "status": "BLOCKED"
+    }
+  ]
+}

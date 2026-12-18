@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "id": "conflict-excavator-03",
+  "seed": 5002,
+  "difficulty": "medium",
+  "max_ticks": 60,
+  "city": {
+    "nodes": [
+      "BASE",
+      "FIRST",
+      "BEST",
+      "HOSPITAL"
+    ],
+    "roads": [
+      {
+        "source": "BASE",
+        "target": "FIRST",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "BASE",
+        "target": "BEST",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "FIRST",
+        "target": "BEST",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "FIRST",
+        "target": "HOSPITAL",
+        "travel_time": 1,
+        "status": "OPEN"
+      },
+      {
+        "source": "BEST",
+        "target": "HOSPITAL",
+        "travel_time": 1,
+        "status": "OPEN"
+      }
+    ]
+  },
+  "incidents": [
+    {
+      "id": "incident-first",
+      "location": "FIRST",
+      "type": "COLLAPSE",
+      "severity": 5,
+      "trapped_people": 6,
+      "injured_people": 0,
+      "required_resources": {
+        "EXCAVATOR": 1,
+        "RESCUE_TEAM": 1
+      },
+      "deadline": 30,
+      "work_remaining": 10,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    },
+    {
+      "id": "incident-best",
+      "location": "BEST",
+      "type": "COLLAPSE",
+      "severity": 4,
+      "trapped_people": 8,
+      "injured_people": 0,
+      "required_resources": {
+        "EXCAVATOR": 1,
+        "RESCUE_TEAM": 1
+      },
+      "deadline": 32,
+      "work_remaining": 1,
+      "status": "ACTIVE",
+      "created_at": 0,
+      "first_response_at": null,
+      "reserved_patients": 0,
+      "in_transit": 0,
+      "rescued_people": 0,
+      "treated_people": 0,
+      "fatalities": 0,
+      "initial_people": 0,
+      "initial_trapped": 0
+    }
+  ],
+  "resources": [
+    {
+      "id": "excavator-0",
+      "type": "EXCAVATOR",
+      "location": "BASE",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-0",
+      "type": "AMBULANCE",
+      "location": "BASE",
+      "capacity": 10,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "ambulance-1",
+      "type": "AMBULANCE",
+      "location": "BASE",
+      "capacity": 10,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "rescue-team-0",
+      "type": "RESCUE_TEAM",
+      "location": "BASE",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    },
+    {
+      "id": "rescue-team-1",
+      "type": "RESCUE_TEAM",
+      "location": "BASE",
+      "capacity": 1,
+      "status": "AVAILABLE",
+      "task_id": null,
+      "route": [],
+      "edge_remaining": 0,
+      "busy_ticks": 0,
+      "available_ticks": 0
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "H0",
+      "location": "HOSPITAL",
+      "beds": 0,
+      "capacity": 50,
+      "reserved_beds": 0,
+      "status": "OPEN"
+    }
+  ],
+  "shelters": [],
+  "events": []
+}

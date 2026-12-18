@@ -1,0 +1,9 @@
+{
+  "version": "phase2-v1",
+  "cases": [
+    {
+      "path": "../scenarios/easy/easy-42.json",
+      "sha256": "d6ccc7d7b7e6fb650272159a82c33fa5d10784a87ebc7b2f706732d9f8ad7c0a"
+    }
+  ]
+}

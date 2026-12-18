@@ -1,0 +1,17 @@
+{
+  "version": "phase3-v1",
+  "cases": [
+    {
+      "path": "../scenarios/dependencies/medical-traffic.json",
+      "sha256": "541418a63ab2292220de4e6d27fd9e937168bd2f6353fbc7475553668a66fd70"
+    },
+    {
+      "path": "../scenarios/dependencies/rescue-logistics-traffic.json",
+      "sha256": "a1675bdd6d266b6816595e0c3965f62ed61713ba18756965dd8f9b3d50a729b2"
+    },
+    {
+      "path": "../scenarios/dependencies/fire-logistics-medical.json",
+      "sha256": "2715af90febee86bd9bec1e3e3cc9042250436404d00ddae69ad4917821954b1"
+    }
+  ]
+}

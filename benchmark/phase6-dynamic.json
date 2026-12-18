@@ -1,0 +1,125 @@
+{
+  "version": "phase6-v1",
+  "cases": [
+    {
+      "path": "../scenarios/dynamic/dynamic-road-01.json",
+      "sha256": "35ada7b64ab5020001fce0d60a267bf6113d276a3c32315a12b9aac9d898b43b"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-02.json",
+      "sha256": "731cebdb64cecc6f268301c942392c674c6ac4a36f4de97d3fdc814b8d9b0a2e"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-03.json",
+      "sha256": "02f9128e2c040235d6120093576c86f6351cebd7022a9267324c6a8ebfdc854e"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-04.json",
+      "sha256": "7199244095576907f3a2c2e9faab317b08af18c1628333eac39846036332df57"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-05.json",
+      "sha256": "fa72b13f9af2695caf74e23ec629b62acda20b99c7d5086b921bf5c990032ca8"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-06.json",
+      "sha256": "83da5b8ce2c981f7d5e8f7caf982d5867dc50e4435767657fa16ffe9ee0027bd"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-07.json",
+      "sha256": "45c17ed5bfe2b7e32ab5453419c9da6f9a3fad9146604d97b327af98672c2c4d"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-08.json",
+      "sha256": "45ec3d40f4ae99bb8cb5bb19e5c185f8722a9ae5ceab8e55ffc35e51e46540c5"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-09.json",
+      "sha256": "1ea70d84294593e783eb19dc046f0ba9bdd98d345baa8402bbd81b0f86220fc1"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-road-10.json",
+      "sha256": "acd7de180fd981443b24a0381edff567a1f9fe57f18912e86848a9ba6c39cfc3"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-hospital-01.json",
+      "sha256": "0f80024b59892fd3573ab9a6fc350e96c3a874c063ffe01aab5fdb634eb3cd34"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-hospital-02.json",
+      "sha256": "c57bd431dde29f5b87248d7adad298fe81aeba49c211f9f893824b3e6d169c9d"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-hospital-03.json",
+      "sha256": "eae6b2f28c0572577c77ea917c05008a534d62bb30847b79e159240753b528ba"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-hospital-04.json",
+      "sha256": "66f3af93b00154b90c08cabe483b487efce23c5cfe76bfd3de702c3ed8ce5164"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-hospital-05.json",
+      "sha256": "0ef6830ec71e9606b651829d0551febf417c6dc2b5a5228ffa211d52fe9b916a"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-resource-01.json",
+      "sha256": "c79382cbaf8a7d1857f43dad1cad5cd14a5b74dc22dcbf8db1d8d591bf30db67"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-resource-02.json",
+      "sha256": "9023e9282bd90a24c41f87e679c99f3af443fe06e7117758ebef4f4802baa294"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-resource-03.json",
+      "sha256": "31ab5b4648287408f1b941972d2b5932e85c9271b254979f63cd6934202d8b0e"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-resource-04.json",
+      "sha256": "7afbeaf7e4cbd9c1234fd600ec3174be737ab86fbd57e738cbfdab0333e2dd58"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-resource-05.json",
+      "sha256": "f38f45b5f5a93ed0da61dd5853a224bac27f34ca4123a41a1710dc80c454b90c"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-aftershock-01.json",
+      "sha256": "f00cceca9c4ca984b4364126ca91be7f62017e46b57c8f4c80b152dcc0181722"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-aftershock-02.json",
+      "sha256": "bd3eb676cdd715c6a7163c199e80e6aa321265673c5b2a097d32fed4bb1b2699"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-aftershock-03.json",
+      "sha256": "1f0cea2249d31cded5f7fe7e5edeaf9bcc74fd0aa78b72d1e520f5bdd6ff5922"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-aftershock-04.json",
+      "sha256": "bc9c00f527425162c30f72c707381a5af49726612ee33a1a3ffdd378b6e95ac2"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-aftershock-05.json",
+      "sha256": "6d3738c85eac766ebe9d181f03fd0703cc1391775324783798732446180fb742"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-compound-01.json",
+      "sha256": "c1ea90e36f3b3f72c017b16e68b27f4525145ab1318bed139453e0367941d876"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-compound-02.json",
+      "sha256": "5df53d9192e824879863c52e204f9e2042d02b981877b27ba5cc9e1b1774f76a"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-compound-03.json",
+      "sha256": "f1f052a556fb4e3fb07de7b99d47465ab319205384350ced824a4f3ac43a0e78"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-compound-04.json",
+      "sha256": "3a67bb5d3f81cc11aa9390cd9847c79c502f217954b84a16dfd6acfc96818d24"
+    },
+    {
+      "path": "../scenarios/dynamic/dynamic-compound-05.json",
+      "sha256": "473bf88fd98e5d52a36a17faa07d40cb293f2697c377829fc64476b9b4e19324"
+    }
+  ]
+}

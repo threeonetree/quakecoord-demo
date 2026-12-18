@@ -1,0 +1,109 @@
+{
+  "version": "phase8-v1",
+  "scope": "easy",
+  "generator": "quakecoord.simulator.scenario.generate_scenario",
+  "base_seed": 8042,
+  "per_difficulty": 25,
+  "cases": [
+    {
+      "path": "../scenarios/phase8/easy/easy-8042.json",
+      "sha256": "1b3cfca4adcdffae3bf8acd76434218977e9d11881d67d675343b8cc8f518bd3"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8043.json",
+      "sha256": "503f5aa6642ce95c90fee9fc96e630f5776a756f1015771d451b8157cb6def83"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8044.json",
+      "sha256": "cecca61e41cfd3906701ee859c99f417b8434c850123130b666cd98d023a5d2e"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8045.json",
+      "sha256": "a97c548e6c8505853125fa8548472cec0c0ddea6f3bcfad339928381b9fd9ab6"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8046.json",
+      "sha256": "0f8fe460d3ad2eee3e9a4a0936b1e1e74e64f524632e43ff6d6c1298c8aa72be"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8047.json",
+      "sha256": "3413d34c2ad9327556994b15d733f12aac600922ec919cd91d036c84d6d70b67"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8048.json",
+      "sha256": "e88cfb71eaf853fedd20750731d9abccb4fb590ea2fc3db93e082931bd70f5d5"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8049.json",
+      "sha256": "33d58c2191440cd7dc0a7f5274b915930a03aac941b8f3774cf8ce20f05cd22d"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8050.json",
+      "sha256": "e03dbb92a3b80a3b6bf0e2900adad4deab9d0232b851f59ea829a41691c4af4c"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8051.json",
+      "sha256": "1be5db0cbe417d2e521f0dc3946dc9c09b028f5a9c9bc674a4362f1e7fe8e237"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8052.json",
+      "sha256": "2dbd049b6dbc71e73865042b8bcfb8889b99595a422292964665f6e00bd337db"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8053.json",
+      "sha256": "fb5c7aa8e3085a87e2d6a0448837965c4de8b8fae28ab3f5f1d9a86b7c73ff52"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8054.json",
+      "sha256": "06500ceb2da5d9df0f86b9a8f2ce993e314830a892c94d42e1811c51a010c777"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8055.json",
+      "sha256": "c5651290b469085ecd2cf33cff2d14b9545d470388f68d08dad6a4dcaa56f907"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8056.json",
+      "sha256": "3fd4ad9e519d6970114572a38615de14e06398d6391088d33d43856e492418fa"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8057.json",
+      "sha256": "b965095b3e18733c308b6db6a924cc33be91f2da59cb37eddcb58b1c0217c82a"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8058.json",
+      "sha256": "ba9da1143db0ee6fed140db22453d01dde3e0b024afc7ce0a66fd6d040078685"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8059.json",
+      "sha256": "957d99f51eb8f104146873f7fc5b034a98911192490c0f9274606df1d1c5c05b"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8060.json",
+      "sha256": "707e18e34da1933d0e1269bb619a1fbf9bed8c6f4533ead39f3fc7f170d8995d"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8061.json",
+      "sha256": "a14b471a03ad81ef0470421d7cc42bb8f1d655bb74b9a35d59d8c0b94eeb5756"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8062.json",
+      "sha256": "6d43438fada2b37cf36951e8b2a582fec4166e31e7951e920112804b90f0d103"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8063.json",
+      "sha256": "6ab00d5caa68dae7cdcf4ea9b5247129b0dc973c42482a253e40d349cb2a9063"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8064.json",
+      "sha256": "ba3050dc0bfafe65adbda18fff052c27c04a858ff64bdd88013ca02376937a4d"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8065.json",
+      "sha256": "87d2b33a708fc7ee520413ebec63314c4e16b12e5bec7611ec6b843094d0c27c"
+    },
+    {
+      "path": "../scenarios/phase8/easy/easy-8066.json",
+      "sha256": "6db42b2adcc649b9e35618212becdf9f2f7e170b93bf249eb09363c88e402815"
+    }
+  ]
+}

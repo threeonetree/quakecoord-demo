@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.vscode/
+
+# Generated local runs
+outputs/
+evaluation/results/
+*.log
